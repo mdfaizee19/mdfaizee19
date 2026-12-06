@@ -8,7 +8,7 @@
 
 ```]\
 OS: Windows 11, WSL2 (Linux)
-Kernel: AIML ENGINEER & L2 BASE CHAIN BUILDER
+Kernel: AIML ENGINEER 
 IDE: VS Code 1.96
 
 Languages.Programming: Python, JavaScript, Java, C++, C
